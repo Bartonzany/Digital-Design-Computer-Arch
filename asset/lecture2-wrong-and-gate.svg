@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="640" viewBox="0 0 700 640">
+  <!-- 白底 -->
+  <rect x="0" y="0" width="700" height="640" fill="#ffffff"/>
+
+  <!-- ===== 导线 ===== -->
+  <g stroke="#111111" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <!-- 3V 轨 -->
+    <line x1="280" y1="60" x2="460" y2="60"/>
+    <!-- 3V -> N1 -->
+    <line x1="380" y1="60" x2="380" y2="115"/>
+    <!-- N1 -> N2 -->
+    <line x1="380" y1="165" x2="380" y2="220"/>
+    <!-- N2 -> Y -->
+    <line x1="380" y1="270" x2="380" y2="340"/>
+    <!-- Y 总线 -->
+    <line x1="220" y1="340" x2="560" y2="340"/>
+    <!-- Y -> P1 源 -->
+    <line x1="220" y1="340" x2="220" y2="395"/>
+    <!-- P1 漏 -> 0V -->
+    <line x1="220" y1="445" x2="220" y2="560"/>
+    <!-- Y -> P2 源 -->
+    <line x1="460" y1="340" x2="460" y2="395"/>
+    <!-- P2 漏 -> 0V -->
+    <line x1="460" y1="445" x2="460" y2="560"/>
+    <!-- 0V 轨 -->
+    <line x1="160" y1="560" x2="460" y2="560"/>
+    <!-- A: N1 栅 + 分支到 P1 栅 -->
+    <line x1="90"  y1="140" x2="330" y2="140"/>
+    <line x1="140" y1="140" x2="140" y2="420"/>
+    <line x1="140" y1="420" x2="150" y2="420"/>
+    <!-- B: N2 栅 + 分支到 P2 栅（绕底部） -->
+    <line x1="90"  y1="245" x2="330" y2="245"/>
+    <line x1="115" y1="245" x2="115" y2="480"/>
+    <line x1="115" y1="480" x2="390" y2="480"/>
+    <line x1="390" y1="480" x2="390" y2="420"/>
+    <line x1="390" y1="420" x2="438" y2="420"/>
+  </g>
+
+  <!-- ===== 晶体管 ===== -->
+  <g stroke="#111111" stroke-width="6" stroke-linecap="round">
+    <!-- N1 沟道（nMOS，串联，接 3V 侧） -->
+    <line x1="380" y1="115" x2="380" y2="165"/>
+    <!-- N2 沟道 -->
+    <line x1="380" y1="220" x2="380" y2="270"/>
+    <!-- P1 沟道（pMOS，并联，接 0V 侧） -->
+    <line x1="220" y1="395" x2="220" y2="445"/>
+    <!-- P2 沟道 -->
+    <line x1="460" y1="395" x2="460" y2="445"/>
+  </g>
+  <g stroke="#111111" stroke-width="3" stroke-linecap="round">
+    <!-- 栅极线 -->
+    <line x1="330" y1="140" x2="372" y2="140"/>  <!-- N1 -->
+    <line x1="330" y1="245" x2="372" y2="245"/>  <!-- N2 -->
+    <line x1="150" y1="420" x2="200" y2="420"/>  <!-- P1 -->
+  </g>
+  <!-- pMOS 栅极气泡 -->
+  <g fill="#ffffff" stroke="#111111" stroke-width="2.5">
+    <circle cx="207" cy="420" r="6"/>  <!-- P1 -->
+    <circle cx="445" cy="420" r="6"/>  <!-- P2 -->
+  </g>
+
+  <!-- ===== 连接点 ===== -->
+  <g fill="#111111">
+    <circle cx="380" cy="60"  r="4"/>
+    <circle cx="140" cy="140" r="4"/>
+    <circle cx="115" cy="245" r="4"/>
+    <circle cx="380" cy="340" r="4"/>
+    <circle cx="460" cy="340" r="4"/>
+    <circle cx="220" cy="560" r="4"/>
+    <circle cx="460" cy="560" r="4"/>
+  </g>
+
+  <!-- 输出端子 -->
+  <circle cx="566" cy="340" r="4.5" fill="#ffffff" stroke="#111111" stroke-width="2.5"/>
+
+  <!-- ===== 文字 ===== -->
+  <g font-family="Helvetica, Arial, 'Noto Sans SC', sans-serif" fill="#111111">
+    <text x="272" y="50" font-size="17" font-weight="bold" text-anchor="end">3 V</text>
+    <text x="148" y="566" font-size="17" font-weight="bold" text-anchor="end">0 V</text>
+    <text x="72"  y="147" font-size="21" font-weight="bold">A</text>
+    <text x="72"  y="252" font-size="21" font-weight="bold">B</text>
+    <text x="578" y="346" font-size="17" font-weight="bold">Out (Y)</text>
+    <text x="392" y="143" font-size="14" font-style="italic">N1</text>
+    <text x="392" y="248" font-size="14" font-style="italic">N2</text>
+    <text x="231" y="424" font-size="14" font-style="italic">P1</text>
+    <text x="471" y="424" font-size="14" font-style="italic">P2</text>
+  </g>
+
+  <!-- ===== 错误标注（红色，教学要点） ===== -->
+  <g font-family="Helvetica, Arial, 'Noto Sans SC', sans-serif" fill="#c0392b" font-size="15" font-weight="bold">
+    <text x="400" y="305">✗ nMOS 上拉（传 1 差）</text>
+    <text x="480" y="548">✗ pMOS 下拉（传 0 差）</text>
+  </g>
+</svg>
