@@ -1,4 +1,4 @@
-# 第 5 讲（5a）· 硬件描述语言 II：Verilog 进阶
+# 第 5 讲（5a）· 硬件描述语言：Verilog 语法
 
 > **课程**：Digital Design and Computer Architecture (DDCA), Spring 2025
 > **讲师**：Prof. Onur Mutlu（ETH Zürich, SAFARI 研究组）
@@ -11,7 +11,7 @@
 
 ## 目录
 
-- [第 5 讲（5a）· 硬件描述语言 II：Verilog 进阶](#第-5-讲5a-硬件描述语言-iiverilog-进阶)
+- [第 5 讲（5a）· 硬件描述语言：Verilog 语法](#第-5-讲5a-硬件描述语言verilog-语法)
   - [目录](#目录)
   - [1. 开场与本讲定位](#1-开场与本讲定位)
   - [2. HDL 回顾：层次化设计与验证](#2-hdl-回顾层次化设计与验证)
