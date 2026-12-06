@@ -5,7 +5,7 @@
 > **时间**：2025 年 2 月 21 日（周五）
 > **视频**：《【苏黎世联邦理工学院】数字设计与计算机体系结构》P2 第 2 讲（总时长 1:48:06）
 > **教材**：Harris & Harris 第 1–2 章（+第 5.1–5.2 节组合部分）；Patt & Patel 第 1–3.3 节
-> **讲义来源**：本笔记由课程视频音频转写 + 官方讲义幻灯片（`Lectures/onur-ddca-2025-lecture2-combinational-logic-afterlecture.pptx`，138 页，已切分为图片存于 `../asset/`）整理而成；「教授讲到」部分译述自视频原声，括号内时间戳可对照视频定位；完整转写见 `../video/lecture2_transcript.json`；未收录进正文的幻灯片可直接翻看 `../Lectures/` 下的原始 PDF。前讲术语见《[第 1 讲讲义](lecture-01-introduction-fundamentals-transistors-gates.md)》附录 A。
+> **讲义来源**：本笔记由课程视频音频转写 + 官方讲义幻灯片（`Lectures/onur-ddca-2025-lecture2-combinational-logic-afterlecture.pptx`，138 页，已切分为图片存于 `../asset/`）整理而成；「教授讲到」部分译述自视频原声，括号内时间戳可对照视频定位；未收录进正文的幻灯片可直接翻看 `../Lectures/` 下的原始 PDF。前讲术语见《[第 1 讲讲义](lecture-01-introduction-fundamentals-transistors-gates.md)》附录 A。
 
 ---
 

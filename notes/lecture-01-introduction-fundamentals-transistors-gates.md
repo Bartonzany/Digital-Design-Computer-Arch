@@ -5,7 +5,7 @@
 > **时间**：2025 年 2 月 20 日
 > **视频**：《【苏黎世联邦理工学院】数字设计与计算机体系结构》P1 第 1 讲（总时长 1:44:24）
 > **教材**：Harris & Harris《Digital Design and Computer Architecture》；Patt & Patel《Introduction to Computing Systems》
-> **讲义来源**：本笔记由课程视频音频转写 + 官方讲义幻灯片（`Lectures/onur-ddca-2025-lecture1-intro-afterlecture.pptx`，已转 PDF 并切分为图片存于 `../asset/`）整理而成；正文中「教授讲到」部分译述自视频原声，括号内时间戳可对照视频定位；完整转写见 `../video/lecture1_transcript.json`；未收录进正文的幻灯片可直接翻看 `../Lectures/` 下的原始 PDF。
+> **讲义来源**：本笔记由课程视频音频转写 + 官方讲义幻灯片（`Lectures/onur-ddca-2025-lecture1-intro-afterlecture.pptx`，已转 PDF 并切分为图片存于 `../asset/`）整理而成；正文中「教授讲到」部分译述自视频原声，括号内时间戳可对照视频定位；未收录进正文的幻灯片可直接翻看 `../Lectures/` 下的原始 PDF。
 
 ---
 
